@@ -1,0 +1,21 @@
+name: SpeedCameraAlert
+options:
+  deploymentTarget:
+    iOS: '17.0'
+targets:
+  SpeedCameraAlert:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.speedcamera.alert.ios
+        SWIFT_VERSION: '5.0'
+    info:
+      path: Info.plist
+      properties:
+        CFBundleDisplayName: Speed Camera Alert
+        UILaunchScreen: {}
+        NSLocationWhenInUseUsageDescription: Show your location and nearby speed cameras.
+        NSLocationAlwaysAndWhenInUseUsageDescription: Warn about speed cameras while using navigation apps.
+        UIBackgroundModes: [location]

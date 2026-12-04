@@ -1,0 +1,14 @@
+workflows:
+  ios-unsigned:
+    name: iOS unsigned compile check
+    environment:
+      xcode: latest
+    scripts:
+      - name: Generate project
+        script: |
+          brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
+          xcodegen generate
+      - name: Build without signing
+        script: xcodebuild -project SpeedCameraAlert.xcodeproj -scheme SpeedCameraAlert -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+    artifacts:
+      - build/Build/Products/Release-iphoneos/*.app

@@ -1,0 +1,1252 @@
+[
+  {
+    "id": "1-1",
+    "lat": 34.062983,
+    "lon": -118.262126,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "Beverly Blvd",
+    "from_street": "Belmont Ave",
+    "to_street": "Witmer St"
+  },
+  {
+    "id": "1-2",
+    "lat": 34.104191,
+    "lon": -118.237529,
+    "limit_mph": 30,
+    "status": "construction",
+    "street": "Cypress Ave",
+    "from_street": "Cazador St",
+    "to_street": "Macon St (midblock)"
+  },
+  {
+    "id": "1-3",
+    "lat": 34.102001,
+    "lon": -118.203156,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "N Figueroa St",
+    "from_street": "Avenue 45",
+    "to_street": "Avenue 51"
+  },
+  {
+    "id": "1-4",
+    "lat": 34.029398,
+    "lon": -118.275218,
+    "limit_mph": 30,
+    "status": "construction",
+    "street": "S Figueroa St",
+    "from_street": "W Adams Blvd",
+    "to_street": "W 23rd St"
+  },
+  {
+    "id": "1-5",
+    "lat": 34.057734,
+    "lon": -118.28675,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "W 8th St",
+    "from_street": "S Westmoreland Ave",
+    "to_street": "S Hoover St"
+  },
+  {
+    "id": "1-6",
+    "lat": 34.052408,
+    "lon": -118.289106,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "W Olympic Blvd",
+    "from_street": "Elden Ave",
+    "to_street": "S Hoover St"
+  },
+  {
+    "id": "1-7",
+    "lat": 34.040002,
+    "lon": -118.29259,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "W Washington Blvd",
+    "from_street": "S New Hampshire Ave S Vermont Ave",
+    "to_street": ""
+  },
+  {
+    "id": "1-8",
+    "lat": 34.061834,
+    "lon": -118.285111,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Wilshire Blvd",
+    "from_street": "S Rampart Blvd",
+    "to_street": "S Park View St"
+  },
+  {
+    "id": "2-1",
+    "lat": 34.194582,
+    "lon": -118.413803,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "Coldwater Canyon Ave",
+    "from_street": "Vanowen St",
+    "to_street": "Bassett St"
+  },
+  {
+    "id": "2-2",
+    "lat": 34.192497,
+    "lon": -118.396523,
+    "limit_mph": 40,
+    "status": "live",
+    "street": "Laurel Canyon Blvd",
+    "from_street": "Archwood St",
+    "to_street": "Vanowen St"
+  },
+  {
+    "id": "2-3",
+    "lat": 34.164903,
+    "lon": -118.377402,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Magnolia Blvd",
+    "from_street": "Tujunga Ave",
+    "to_street": "Klump Ave"
+  },
+  {
+    "id": "2-4",
+    "lat": 34.179409,
+    "lon": -118.415334,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "Oxnard St",
+    "from_street": "Ethel Ave",
+    "to_street": "Coldwater Canyon Ave"
+  },
+  {
+    "id": "2-5",
+    "lat": 34.201203,
+    "lon": -118.438657,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Sherman Way",
+    "from_street": "N Cedar Rd",
+    "to_street": "Costello Ave"
+  },
+  {
+    "id": "2-6",
+    "lat": 34.193953,
+    "lon": -118.414064,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Vanowen St",
+    "from_street": "Morse Ave",
+    "to_street": "Goodland Ave"
+  },
+  {
+    "id": "2-7",
+    "lat": 34.186575,
+    "lon": -118.415679,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Victory Blvd",
+    "from_street": "Ethel Ave",
+    "to_street": "Coldwater Canyon Ave"
+  },
+  {
+    "id": "2-8",
+    "lat": 34.186671,
+    "lon": -118.429222,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Victory Blvd",
+    "from_street": "Mammoth Ave",
+    "to_street": "Ventura Canyon Ave"
+  },
+  {
+    "id": "3-1",
+    "lat": 34.186597,
+    "lon": -118.538576,
+    "limit_mph": 45,
+    "status": "construction",
+    "street": "Victory Blvd",
+    "from_street": "Canby Ave",
+    "to_street": "LA River"
+  },
+  {
+    "id": "3-2",
+    "lat": 34.185338,
+    "lon": -118.536034,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Reseda Blvd",
+    "from_street": "Erwin St",
+    "to_street": "Victory Blvd"
+  },
+  {
+    "id": "3-3",
+    "lat": 34.214273,
+    "lon": -118.571034,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Winnetka Ave",
+    "from_street": "Arminta St",
+    "to_street": "Strathern St"
+  },
+  {
+    "id": "3-4",
+    "lat": 34.171294,
+    "lon": -118.570029,
+    "limit_mph": 40,
+    "status": "construction",
+    "street": "Ventura Blvd",
+    "from_street": "Winnetka Ave",
+    "to_street": "Quakertown Ave"
+  },
+  {
+    "id": "3-5",
+    "lat": 34.19382,
+    "lon": -118.562809,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Vanowen St",
+    "from_street": "Hatillo Ave",
+    "to_street": "Corbin Ave"
+  },
+  {
+    "id": "3-6",
+    "lat": 34.203169,
+    "lon": -118.536062,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Reseda Blvd",
+    "from_street": "Wyandotte St",
+    "to_street": "Valerio St"
+  },
+  {
+    "id": "3-7",
+    "lat": 34.201101,
+    "lon": -118.551834,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Sherman Way",
+    "from_street": "Vanalden Ave",
+    "to_street": "Calvin Ave"
+  },
+  {
+    "id": "3-8",
+    "lat": 34.186576,
+    "lon": -118.555901,
+    "limit_mph": 45,
+    "status": "construction",
+    "street": "Victory Blvd",
+    "from_street": "Belmar Ave",
+    "to_street": "Tampa Ave"
+  },
+  {
+    "id": "4-1",
+    "lat": 34.106195,
+    "lon": -118.337495,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "N Highland Ave",
+    "from_street": "Franklin Pl",
+    "to_street": "Camrose Dr"
+  },
+  {
+    "id": "4-2",
+    "lat": 34.186605,
+    "lon": -118.526767,
+    "limit_mph": 45,
+    "status": "construction",
+    "street": "Victory Blvd",
+    "from_street": "LA River",
+    "to_street": "Newcastle Ave"
+  },
+  {
+    "id": "4-3",
+    "lat": 34.108423,
+    "lon": -118.306173,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "N Western Ave",
+    "from_street": "Franklin Ave",
+    "to_street": "Los Feliz Blvd"
+  },
+  {
+    "id": "4-4",
+    "lat": 34.201132,
+    "lon": -118.526755,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Sherman Way",
+    "from_street": "Lindley Ave",
+    "to_street": "Hesperia Ave"
+  },
+  {
+    "id": "4-5",
+    "lat": 34.101646,
+    "lon": -118.35094,
+    "limit_mph": 30,
+    "status": "construction",
+    "street": "Hollywood Blvd",
+    "from_street": "N Vista St",
+    "to_street": "Camino Palmero St"
+  },
+  {
+    "id": "4-6",
+    "lat": 34.172115,
+    "lon": -118.462064,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Burbank Blvd",
+    "from_street": "Sepulveda Blvd",
+    "to_street": "Kester Ave"
+  },
+  {
+    "id": "4-7",
+    "lat": 34.105258,
+    "lon": -118.319645,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "Franklin Ave",
+    "from_street": "Cheremoya Ave",
+    "to_street": "Tamarind Ave (north)"
+  },
+  {
+    "id": "4-8",
+    "lat": 34.095799,
+    "lon": -118.280627,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Fountain Ave",
+    "from_street": "Sunset Blvd",
+    "to_street": "Hyperion Ave"
+  },
+  {
+    "id": "4-9",
+    "lat": 34.165365,
+    "lon": -118.518572,
+    "limit_mph": 40,
+    "status": "construction",
+    "street": "White Oak Ave",
+    "from_street": "Ventura Blvd",
+    "to_street": "Margate St"
+  },
+  {
+    "id": "5-1",
+    "lat": 34.04801,
+    "lon": -118.376143,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "S La Cienega Blvd",
+    "from_street": "W 18th St",
+    "to_street": "Horner St"
+  },
+  {
+    "id": "5-2",
+    "lat": 34.05623,
+    "lon": -118.376175,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "S La Cienega Blvd",
+    "from_street": "W Pico Blvd",
+    "to_street": "W Olympic Blvd"
+  },
+  {
+    "id": "5-3",
+    "lat": 34.074935,
+    "lon": -118.34404,
+    "limit_mph": 30,
+    "status": "live",
+    "street": "N La Brea Ave",
+    "from_street": "W 1st St",
+    "to_street": "Beverly Blvd"
+  },
+  {
+    "id": "5-4",
+    "lat": 34.05718,
+    "lon": -118.343756,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "W Olympic Blvd",
+    "from_street": "S La Brea Ave",
+    "to_street": "S Sycamore Ave"
+  },
+  {
+    "id": "5-5",
+    "lat": 34.082859,
+    "lon": -118.361467,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "N Fairfax Ave",
+    "from_street": "Clinton St",
+    "to_street": "Waring Ave"
+  },
+  {
+    "id": "5-6",
+    "lat": 34.058833,
+    "lon": -118.369475,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "W Olympic Blvd",
+    "from_street": "Alvira St",
+    "to_street": "Stearns Dr"
+  },
+  {
+    "id": "5-7",
+    "lat": 34.083789,
+    "lon": -118.360226,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "Melrose Ave",
+    "from_street": "N Hayworth Ave",
+    "to_street": "N Orange Grove Ave"
+  },
+  {
+    "id": "5-8",
+    "lat": 34.039934,
+    "lon": -118.438349,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "W Olympic Blvd",
+    "from_street": "Greenfield Ave",
+    "to_street": "Purdue Ave"
+  },
+  {
+    "id": "6-1",
+    "lat": 34.235452,
+    "lon": -118.455807,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Nordhoff St",
+    "from_street": "Pacoima Wash",
+    "to_street": "Cedros Ave"
+  },
+  {
+    "id": "6-2",
+    "lat": 34.191003,
+    "lon": -118.501251,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Balboa Blvd",
+    "from_street": "Orange Line Busway",
+    "to_street": "Archwood St"
+  },
+  {
+    "id": "6-3",
+    "lat": 34.186627,
+    "lon": -118.505901,
+    "limit_mph": 45,
+    "status": "construction",
+    "street": "Victory Blvd",
+    "from_street": "Louise Ave",
+    "to_street": "High Tech Los Angeles East Dwy"
+  },
+  {
+    "id": "6-4",
+    "lat": 34.186657,
+    "lon": -118.458923,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "Victory Blvd",
+    "from_street": "Kester Ave",
+    "to_street": "Cedros Ave"
+  },
+  {
+    "id": "6-5",
+    "lat": 34.193926,
+    "lon": -118.462765,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Vanowen St",
+    "from_street": "Sepulveda Blvd",
+    "to_street": "Columbus Ave"
+  },
+  {
+    "id": "6-6",
+    "lat": 34.201229,
+    "lon": -118.454728,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Sherman Way",
+    "from_street": "Kester Ave",
+    "to_street": "Sherman Cir (midblock)"
+  },
+  {
+    "id": "6-7",
+    "lat": 34.209555,
+    "lon": -118.466212,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Sepulveda Blvd",
+    "from_street": "Stagg St",
+    "to_street": "Saticoy St"
+  },
+  {
+    "id": "6-8",
+    "lat": 34.216882,
+    "lon": -118.430784,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Woodman Ave",
+    "from_street": "Roscoe Blvd",
+    "to_street": "Strathern St"
+  },
+  {
+    "id": "6-9",
+    "lat": 34.238292,
+    "lon": -118.442485,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Woodman Ave",
+    "from_street": "Terra Bella St",
+    "to_street": "Nordhoff St"
+  },
+  {
+    "id": "7-1",
+    "lat": 34.241119,
+    "lon": -118.467549,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "Sepulveda Blvd",
+    "from_street": "Tupper St",
+    "to_street": "Plummer St"
+  },
+  {
+    "id": "7-2",
+    "lat": 34.257894,
+    "lon": -118.433351,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Van Nuys Blvd",
+    "from_street": "5 Fwy",
+    "to_street": "Laurel Canyon Blvd"
+  },
+  {
+    "id": "7-3",
+    "lat": 34.259741,
+    "lon": -118.320766,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "Foothill Blvd",
+    "from_street": "Newhome Ave",
+    "to_street": "Sherman Grove Ave"
+  },
+  {
+    "id": "7-4",
+    "lat": 34.259873,
+    "lon": -118.433279,
+    "limit_mph": 40,
+    "status": "construction",
+    "street": "Laurel Canyon Blvd",
+    "from_street": "Pinney St",
+    "to_street": "Hoyt St"
+  },
+  {
+    "id": "7-5",
+    "lat": 34.309767,
+    "lon": -118.447367,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Polk St",
+    "from_street": "Glenoaks Blvd",
+    "to_street": "Fellows Ave (midblock)"
+  },
+  {
+    "id": "7-6",
+    "lat": 34.268493,
+    "lon": -118.442468,
+    "limit_mph": 40,
+    "status": "construction",
+    "street": "Laurel Canyon Blvd",
+    "from_street": "Wolfskill St",
+    "to_street": "Pacoima Wash"
+  },
+  {
+    "id": "7-7",
+    "lat": 34.23548,
+    "lon": -118.459881,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Nordhoff St",
+    "from_street": "Noble Ave",
+    "to_street": "Pacoima Wash"
+  },
+  {
+    "id": "7-8",
+    "lat": 34.272368,
+    "lon": -118.413512,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Van Nuys Blvd",
+    "from_street": "Herrick Ave",
+    "to_street": "De Foe Ave"
+  },
+  {
+    "id": "8-1",
+    "lat": 33.974635,
+    "lon": -118.289221,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "W Florence Ave",
+    "from_street": "S Vermont Ave",
+    "to_street": "S Hoover St"
+  },
+  {
+    "id": "8-2",
+    "lat": 33.977956,
+    "lon": -118.291649,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "S Vermont Ave",
+    "from_street": "W 66th St",
+    "to_street": "W Florence Ave"
+  },
+  {
+    "id": "8-3",
+    "lat": 33.963592,
+    "lon": -118.282713,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "S Figueroa St",
+    "from_street": "W 85th St",
+    "to_street": "W Manchester Ave"
+  },
+  {
+    "id": "8-4",
+    "lat": 33.974585,
+    "lon": -118.319144,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "W Florence Ave",
+    "from_street": "S Van Ness Ave",
+    "to_street": "Haas Ave"
+  },
+  {
+    "id": "8-5",
+    "lat": 33.98235,
+    "lon": -118.298752,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "W Gage Ave",
+    "from_street": "S Halldale Ave",
+    "to_street": "Raymond Ave"
+  },
+  {
+    "id": "8-6",
+    "lat": 33.981916,
+    "lon": -118.300263,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "S Normandie Ave",
+    "from_street": "W 62nd St",
+    "to_street": "W 64th St"
+  },
+  {
+    "id": "8-7",
+    "lat": 34.010855,
+    "lon": -118.311617,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "W Martin Luther King Jr Blvd",
+    "from_street": "S Saint Andrews Pl",
+    "to_street": "S Hobart Blvd"
+  },
+  {
+    "id": "8-8",
+    "lat": 33.994634,
+    "lon": -118.308939,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "S Western Ave",
+    "from_street": "W 53rd St",
+    "to_street": "W 55th St"
+  },
+  {
+    "id": "8-9",
+    "lat": 33.978424,
+    "lon": -118.282807,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "S Figueroa St",
+    "from_street": "W 67th St",
+    "to_street": "W 68th St (east)"
+  },
+  {
+    "id": "9-1",
+    "lat": 33.989119,
+    "lon": -118.29164,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "W Slauson Ave",
+    "from_street": "S Budlong Ave",
+    "to_street": "Menlo Ave"
+  },
+  {
+    "id": "9-2",
+    "lat": 33.990859,
+    "lon": -118.291496,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "S Vermont Ave",
+    "from_street": "W 57th St",
+    "to_street": "W 58th Pl"
+  },
+  {
+    "id": "9-3",
+    "lat": 33.960171,
+    "lon": -118.257352,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "E Manchester Ave",
+    "from_street": "Wadsworth Ave",
+    "to_street": "S Central Ave"
+  },
+  {
+    "id": "9-4",
+    "lat": 33.982893,
+    "lon": -118.282676,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "S Figueroa St",
+    "from_street": "W 62nd St",
+    "to_street": "W Gage Ave"
+  },
+  {
+    "id": "9-5",
+    "lat": 33.982371,
+    "lon": -118.284976,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "W Gage Ave",
+    "from_street": "S Hoover St",
+    "to_street": "S Figueroa St"
+  },
+  {
+    "id": "9-6",
+    "lat": 34.003907,
+    "lon": -118.255247,
+    "limit_mph": 30,
+    "status": "construction",
+    "street": "E Vernon Ave",
+    "from_street": "Wadsworth Ave",
+    "to_street": "Hooper Ave"
+  },
+  {
+    "id": "9-7",
+    "lat": 33.989223,
+    "lon": -118.274072,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "W Slauson Ave",
+    "from_street": "Brentwood St",
+    "to_street": "Inskeep Ave (midblock)"
+  },
+  {
+    "id": "9-8",
+    "lat": 33.97051,
+    "lon": -118.265167,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Avalon Blvd",
+    "from_street": "E 74th St",
+    "to_street": "E 77th St"
+  },
+  {
+    "id": "9-9",
+    "lat": 33.954752,
+    "lon": -118.256428,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "S Central Ave",
+    "from_street": "E 91st St (east)",
+    "to_street": "E 92nd Ave"
+  },
+  {
+    "id": "10-1",
+    "lat": 34.020256,
+    "lon": -118.372425,
+    "limit_mph": 45,
+    "status": "live",
+    "street": "S La Cienega Blvd",
+    "from_street": "3721 La Cienega Blvd",
+    "to_street": "Bowesfield St"
+  },
+  {
+    "id": "10-2",
+    "lat": 34.052637,
+    "lon": -118.298302,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "W Olympic Blvd",
+    "from_street": "Irolo St",
+    "to_street": "Fedora St"
+  },
+  {
+    "id": "10-3",
+    "lat": 34.043793,
+    "lon": -118.376694,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "S La Cienega Blvd",
+    "from_street": "Sawyer St",
+    "to_street": "18th St"
+  },
+  {
+    "id": "10-4",
+    "lat": 34.063604,
+    "lon": -118.293139,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "W 6th St",
+    "from_street": "S Berendo St",
+    "to_street": "S Vermont Ave"
+  },
+  {
+    "id": "10-5",
+    "lat": 34.025596,
+    "lon": -118.334132,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "W Jefferson Blvd",
+    "from_street": "Crenshaw Blvd",
+    "to_street": "S Bronson Ave"
+  },
+  {
+    "id": "10-6",
+    "lat": 34.039913,
+    "lon": -118.31835,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "W Washington Blvd",
+    "from_street": "3rd Ave",
+    "to_street": "S Van Ness Ave"
+  },
+  {
+    "id": "10-7",
+    "lat": 34.033992,
+    "lon": -118.308981,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "S Western Ave",
+    "from_street": "W 24th St",
+    "to_street": "W Adams Blvd"
+  },
+  {
+    "id": "10-8",
+    "lat": 34.015169,
+    "lon": -118.355517,
+    "limit_mph": 40,
+    "status": "construction",
+    "street": "S La Brea Ave",
+    "from_street": "Veronica St",
+    "to_street": "Coliseum St"
+  },
+  {
+    "id": "10-9",
+    "lat": 34.038761,
+    "lon": -118.317727,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Arlington Ave",
+    "from_street": "W 21st St",
+    "to_street": "W 18th St"
+  },
+  {
+    "id": "11-1",
+    "lat": 33.993077,
+    "lon": -118.454668,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "Venice Blvd",
+    "from_street": "Lincoln Blvd",
+    "to_street": "Pisani Pl"
+  },
+  {
+    "id": "11-2",
+    "lat": 34.025995,
+    "lon": -118.432188,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "National Blvd",
+    "from_street": "Butler Ave",
+    "to_street": "405 Fwy"
+  },
+  {
+    "id": "11-3",
+    "lat": 34.045786,
+    "lon": -118.457868,
+    "limit_mph": 30,
+    "status": "construction",
+    "street": "S Barrington Ave",
+    "from_street": "Ohio Ave",
+    "to_street": "Santa Monica Blvd"
+  },
+  {
+    "id": "11-4",
+    "lat": 33.988169,
+    "lon": -118.452206,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Washington Blvd",
+    "from_street": "Marr St",
+    "to_street": "Thatcher Ave"
+  },
+  {
+    "id": "11-5",
+    "lat": 33.965298,
+    "lon": -118.385314,
+    "limit_mph": 40,
+    "status": "construction",
+    "street": "La Tijera Blvd",
+    "from_street": "Manchester Ave",
+    "to_street": "74th St"
+  },
+  {
+    "id": "11-6",
+    "lat": 33.947771,
+    "lon": -118.443963,
+    "limit_mph": 40,
+    "status": "construction",
+    "street": "Vista Del Mar",
+    "from_street": "City Limit",
+    "to_street": "Culver Blvd"
+  },
+  {
+    "id": "11-7",
+    "lat": 34.131226,
+    "lon": -118.490748,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Mulholland Dr",
+    "from_street": "Calneva",
+    "to_street": "Corda"
+  },
+  {
+    "id": "11-8",
+    "lat": 33.998236,
+    "lon": -118.415044,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Slauson Ave",
+    "from_street": "Braddock Dr",
+    "to_street": "Culver Blvd"
+  },
+  {
+    "id": "12-1",
+    "lat": 34.248222,
+    "lon": -118.502434,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "Balboa Blvd",
+    "from_street": "Lassen St",
+    "to_street": "Plummer St"
+  },
+  {
+    "id": "12-2",
+    "lat": 34.273943,
+    "lon": -118.50219,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Balboa Blvd",
+    "from_street": "118 Fwy",
+    "to_street": "Tulsa St"
+  },
+  {
+    "id": "12-3",
+    "lat": 34.235713,
+    "lon": -118.495614,
+    "limit_mph": 40,
+    "status": "live",
+    "street": "Nordhoff St",
+    "from_street": "Petit Ave",
+    "to_street": "Gothic Ave"
+  },
+  {
+    "id": "12-4",
+    "lat": 34.235597,
+    "lon": -118.540477,
+    "limit_mph": 40,
+    "status": "construction",
+    "street": "Nordhoff St",
+    "from_street": "Geyser Ave",
+    "to_street": "Yolanda Ave"
+  },
+  {
+    "id": "12-5",
+    "lat": 34.247979,
+    "lon": -118.536106,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Reseda Blvd",
+    "from_street": "Kinzie St",
+    "to_street": "Superior St"
+  },
+  {
+    "id": "12-6",
+    "lat": 34.251352,
+    "lon": -118.553463,
+    "limit_mph": 40,
+    "status": "construction",
+    "street": "Tampa Ave",
+    "from_street": "Merridy St",
+    "to_street": "Lassen St"
+  },
+  {
+    "id": "12-7",
+    "lat": 34.297102,
+    "lon": -118.561337,
+    "limit_mph": 45,
+    "status": "construction",
+    "street": "Sesnon Blvd",
+    "from_street": "High Glen Way",
+    "to_street": "Reseda Blvd"
+  },
+  {
+    "id": "12-8",
+    "lat": 34.190244,
+    "lon": -118.656286,
+    "limit_mph": 45,
+    "status": "construction",
+    "street": "Valley Circle Blvd",
+    "from_street": "Victory Blvd",
+    "to_street": "Highlander Rd"
+  },
+  {
+    "id": "13-1",
+    "lat": 34.099883,
+    "lon": -118.33869,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "N Highland Ave",
+    "from_street": "W Sunset Blvd",
+    "to_street": "Hollywood Blvd"
+  },
+  {
+    "id": "13-2",
+    "lat": 34.098058,
+    "lon": -118.316874,
+    "limit_mph": 30,
+    "status": "construction",
+    "street": "W Sunset Blvd",
+    "from_street": "N Bronson Ave",
+    "to_street": "101 Fwy"
+  },
+  {
+    "id": "13-3",
+    "lat": 34.078046,
+    "lon": -118.265536,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "W Sunset Blvd",
+    "from_street": "Rosemont Ave",
+    "to_street": "N Alvarado St"
+  },
+  {
+    "id": "13-4",
+    "lat": 34.097975,
+    "lon": -118.340596,
+    "limit_mph": 30,
+    "status": "construction",
+    "street": "W Sunset Blvd",
+    "from_street": "N Sycamore Ave",
+    "to_street": "N McCadden Pl"
+  },
+  {
+    "id": "13-5",
+    "lat": 34.090806,
+    "lon": -118.304045,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "Santa Monica Blvd",
+    "from_street": "N Hobart Blvd",
+    "to_street": "N Normandie Ave"
+  },
+  {
+    "id": "13-6",
+    "lat": 34.101001,
+    "lon": -118.250901,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Riverside Dr",
+    "from_street": "Riverside Ter",
+    "to_street": "Allesandro St"
+  },
+  {
+    "id": "13-7",
+    "lat": 34.068989,
+    "lon": -118.286271,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "3rd St",
+    "from_street": "Virgil Ave",
+    "to_street": "Commonwealth Ave"
+  },
+  {
+    "id": "13-8",
+    "lat": 34.084445,
+    "lon": -118.291726,
+    "limit_mph": 30,
+    "status": "construction",
+    "street": "N Vermont Ave",
+    "from_street": "Melrose Ave",
+    "to_street": "Marathon St"
+  },
+  {
+    "id": "14-1",
+    "lat": 34.043004,
+    "lon": -118.220858,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "E 4th St",
+    "from_street": "S Pecan St",
+    "to_street": "S Boyle Ave"
+  },
+  {
+    "id": "14-2",
+    "lat": 34.038294,
+    "lon": -118.206563,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "E 4th St",
+    "from_street": "S Mott Ave",
+    "to_street": "S Evergreen Ave"
+  },
+  {
+    "id": "14-3",
+    "lat": 34.03064,
+    "lon": -118.255318,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "S San Pedro St",
+    "from_street": "E 17th St",
+    "to_street": "E 15th St"
+  },
+  {
+    "id": "14-4",
+    "lat": 34.043814,
+    "lon": -118.244171,
+    "limit_mph": 40,
+    "status": "construction",
+    "street": "S San Pedro St",
+    "from_street": "E 6th St",
+    "to_street": "Winston St"
+  },
+  {
+    "id": "14-5",
+    "lat": 34.048047,
+    "lon": -118.257801,
+    "limit_mph": 25,
+    "status": "construction",
+    "street": "W 7th St",
+    "from_street": "S Flower St",
+    "to_street": "S Grand Ave"
+  },
+  {
+    "id": "14-6",
+    "lat": 34.039537,
+    "lon": -118.212451,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "S Soto St",
+    "from_street": "E 6th St",
+    "to_street": "E 4th St"
+  },
+  {
+    "id": "14-7",
+    "lat": 34.084807,
+    "lon": -118.189081,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Huntington Dr",
+    "from_street": "Topaz St",
+    "to_street": "Monterey Rd"
+  },
+  {
+    "id": "14-8",
+    "lat": 34.059802,
+    "lon": -118.213639,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Marengo St",
+    "from_street": "N Mission Rd",
+    "to_street": "Lord St"
+  },
+  {
+    "id": "15-1",
+    "lat": 33.792224,
+    "lon": -118.263403,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "N Avalon Blvd",
+    "from_street": "W Sandison St",
+    "to_street": "E N St"
+  },
+  {
+    "id": "15-2",
+    "lat": 33.932312,
+    "lon": -118.254258,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "S Central Ave",
+    "from_street": "E 109th St",
+    "to_street": "E 114th St"
+  },
+  {
+    "id": "15-3",
+    "lat": 33.943431,
+    "lon": -118.243521,
+    "limit_mph": 25,
+    "status": "construction",
+    "street": "Grandee Ave",
+    "from_street": "E Century Blvd",
+    "to_street": "E 108th St"
+  },
+  {
+    "id": "15-4",
+    "lat": 33.943209,
+    "lon": -118.244621,
+    "limit_mph": 30,
+    "status": "construction",
+    "street": "E 103rd St",
+    "from_street": "Fifth Blvd (midblock)",
+    "to_street": "Grandee Ave"
+  },
+  {
+    "id": "15-5",
+    "lat": 33.933842,
+    "lon": -118.239105,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Wilmington Ave",
+    "from_street": "E 110th St",
+    "to_street": "E 113th St"
+  },
+  {
+    "id": "15-6",
+    "lat": 33.742246,
+    "lon": -118.292319,
+    "limit_mph": 35,
+    "status": "live",
+    "street": "S Gaffey St",
+    "from_street": "W 1st St",
+    "to_street": "W 2nd St"
+  },
+  {
+    "id": "15-7",
+    "lat": 33.931056,
+    "lon": -118.265182,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Imperial Hwy",
+    "from_street": "Avalon Blvd",
+    "to_street": "Stanford Ave"
+  },
+  {
+    "id": "15-8",
+    "lat": 33.793002,
+    "lon": -118.290843,
+    "limit_mph": 35,
+    "status": "construction",
+    "street": "Vermont Ave",
+    "from_street": "253rd St",
+    "to_street": "255th St"
+  }
+]
