@@ -6,9 +6,13 @@ workflows:
     scripts:
       - name: Generate project
         script: |
+          cd SpeedCameraAlert-iOS
           brew list xcodegen >/dev/null 2>&1 || brew install xcodegen
           xcodegen generate
       - name: Build without signing
-        script: xcodebuild -project SpeedCameraAlert.xcodeproj -scheme SpeedCameraAlert -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
+        script: |
+          cd SpeedCameraAlert-iOS
+          xcodebuild -project SpeedCameraAlert.xcodeproj -scheme SpeedCameraAlert -configuration Release -sdk iphoneos -derivedDataPath build CODE_SIGNING_ALLOWED=NO build
     artifacts:
-      - build/Build/Products/Release-iphoneos/*.app
+      - SpeedCameraAlert-iOS/build/Build/Products/Release-iphoneos/*.app
+
